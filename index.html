@@ -271,23 +271,44 @@
           <div class="portfolio-filters-wrapper" data-aos="fade-up" data-aos-delay="100">
             <ul class="portfolio-filters isotope-filters">
               <li data-filter="*" class="filter-active">All Projects</li>
+              <li data-filter=".filter-integrated">Integrated Projects</li>
               <li data-filter=".filter-branding">SQL</li>
-              <li data-filter=".filter-web">Tableau</li>
               <li data-filter=".filter-print">Power BI</li>
-              <li data-filter=".filter-motion" style="display: none;">Python</li>
+              <li data-filter=".filter-web">Tableau</li>
             </ul>
           </div>
 
           <div class="row gy-4 portfolio-grid isotope-container" data-aos="fade-up" data-aos-delay="200">
 
+            <!-- 1. Integrated Project (Sabse Pehle) -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-integrated">
+              <div class="portfolio-card">
+                <div class="image-container">
+                  <img src="assets/img/portfolio/customer.jpg" class="img-fluid" alt="Customer Behaviour Analysis" loading="lazy">
+                  <div class="overlay">
+                    <div class="overlay-content">
+                      <a href="https://github.com/farhanakhtar-da/customer_behaviour_analysis" class="details-link" title="View Project on GitHub" target="_blank">
+                        <i class="bi bi-arrow-right"></i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+                <div class="content">
+                  <h3>Customer Behaviour Analysis</h3>
+                  <p>End-to-end analysis in Python, PostgreSQL & Power BI.</p>
+                </div>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <!-- 2. Data Cleaning in SQL -->
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
               <div class="portfolio-card">
                 <div class="image-container">
-                  <img src="assets/img/portfolio/datacleaning.jpg" class="img-fluid" alt="Brand Identity" loading="lazy">
+                  <img src="assets/img/portfolio/data cleaning.jpg" class="img-fluid" alt="Data Cleaning in SQL" loading="lazy">
                   <div class="overlay">
                     <div class="overlay-content">
                       <a href="https://github.com/farhanakhtar-da/Layoffs-SQL-Project/blob/main/1_data_cleaning.sql" class="details-link" title="View Project on GitHub" target="_blank">
-                      <i class="bi bi-arrow-right"></i>
+                        <i class="bi bi-arrow-right"></i>
                       </a>
                     </div>
                   </div>
@@ -299,74 +320,15 @@
               </div>
             </div><!-- End Portfolio Item -->
 
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-web">
-              <div class="portfolio-card">
-                <div class="image-container">
-                  <img src="assets/img/portfolio/tableau.jpg" class="img-fluid" alt="Tableau Projects" loading="lazy">
-                  <div class="overlay">
-                    <div class="overlay-content">
-                      <a href="https://public.tableau.com/app/profile/farhah.akhtar/vizzes" class="details-link" title="View Project Details" target="_blank">
-                     <i class="bi bi-arrow-right"></i>
-                     </a>
-                    </div>
-                  </div>
-                </div>
-                <div class="content">
-                  <h3>Tableau Projects</h3>
-                  <p>This holds all of my Tableau Dashboards.</p>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-print">
-              <div class="portfolio-card">
-                <div class="image-container">
-                  <img src="assets/img/portfolio/powerbi.jpg" class="img-fluid" alt="Power BI Projects" loading="lazy">
-                  <div class="overlay">
-                    <div class="overlay-content">
-                      <a href="https://github.com/farhanakhtar-da/Data-Professional-Survey-PowerBI" class="details-link" title="View Project on GitHub" target="_blank">
-                      <i class="bi bi-arrow-right"></i>
-                      </a>
-                    </div>
-                  </div>
-                </div>
-                <div class="content">
-                  <h3>Power BI Projects</h3>
-                  <p>Data professionals' salary and career survey dashboard.</p>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-motion" style="display: none;">
-              <div class="portfolio-card">
-                <div class="image-container">
-                  <img src="assets/img/portfolio/portfolio-8.webp" class="img-fluid" alt="Motion Graphics" loading="lazy">
-                  <div class="overlay">
-                    <div class="overlay-content">
-                      <a href="assets/img/portfolio/portfolio-8.webp" class="glightbox zoom-link" title="Motion Graphics">
-                        <i class="bi bi-zoom-in"></i>
-                      </a>
-                      <a href="portfolio-details.html" class="details-link" title="View Project Details">
-                        <i class="bi bi-arrow-right"></i>
-                      </a>
-                    </div>
-                  </div>
-                </div>
-                <div class="content">
-                  <h3>Motion Graphics</h3>
-                  <p>Animated visual storytelling</p>
-                </div>
-              </div>
-            </div><!-- End Portfolio Item -->
-
+            <!-- 3. Data Exploration in SQL -->
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
               <div class="portfolio-card">
                 <div class="image-container">
-                  <img src="assets/img/portfolio/eda.jpg" class="img-fluid" alt="Logo Collection" loading="lazy">
+                  <img src="assets/img/portfolio/eda.jpg" class="img-fluid" alt="Data Exploration in SQL" loading="lazy">
                   <div class="overlay">
                     <div class="overlay-content">
                       <a href="https://github.com/farhanakhtar-da/Layoffs-SQL-Project/blob/main/2_exploratory_data_analysis.sql" class="details-link" title="View Project on GitHub" target="_blank">
-                      <i class="bi bi-arrow-right"></i>
+                        <i class="bi bi-arrow-right"></i>
                       </a>
                     </div>
                   </div>
@@ -378,28 +340,42 @@
               </div>
             </div><!-- End Portfolio Item -->
 
-            
-            
-
-
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-motion" style="display: none;">
+            <!-- 4. Power BI Projects -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-print">
               <div class="portfolio-card">
                 <div class="image-container">
-                  <img src="assets/img/portfolio/portfolio-11.webp" class="img-fluid" alt="Brand Animation" loading="lazy">
+                  <img src="assets/img/portfolio/powerbi.jpg" class="img-fluid" alt="Power BI Projects" loading="lazy">
                   <div class="overlay">
                     <div class="overlay-content">
-                      <a href="assets/img/portfolio/portfolio-11.webp" class="glightbox zoom-link" title="Brand Animation">
-                        <i class="bi bi-zoom-in"></i>
-                      </a>
-                      <a href="portfolio-details.html" class="details-link" title="View Project Details">
+                      <a href="https://github.com/farhanakhtar-da/Data-Professional-Survey-PowerBI" class="details-link" title="View Project on GitHub" target="_blank">
                         <i class="bi bi-arrow-right"></i>
                       </a>
                     </div>
                   </div>
                 </div>
                 <div class="content">
-                  <h3>Brand Animation</h3>
-                  <p>Dynamic brand identity systems</p>
+                  <h3>Power BI Projects</h3>
+                  <p>Data professionals' salary and career survey dashboard.</p>
+                </div>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <!-- 5. Tableau Projects -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-web">
+              <div class="portfolio-card">
+                <div class="image-container">
+                  <img src="assets/img/portfolio/tableau.jpg" class="img-fluid" alt="Tableau Projects" loading="lazy">
+                  <div class="overlay">
+                    <div class="overlay-content">
+                      <a href="https://public.tableau.com/app/profile/farhah.akhtar/vizzes" class="details-link" title="View Project Details" target="_blank">
+                        <i class="bi bi-arrow-right"></i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+                <div class="content">
+                  <h3>Tableau Projects</h3>
+                  <p>This holds all of my Tableau Dashboards.</p>
                 </div>
               </div>
             </div><!-- End Portfolio Item -->
